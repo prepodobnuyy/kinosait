@@ -1,0 +1,13 @@
+{
+    "name": "киносайт",
+    "description": "Киносайт - сайт для поиска фильма",
+    "display": "standalone",
+    "background-color" : "#fff",
+    "orientation" : "portrait-primary",
+    "icons" : [
+        {
+            "src" : "icons/logooo.png",
+            "sizes": "192x192"
+        }
+    ]
+}
